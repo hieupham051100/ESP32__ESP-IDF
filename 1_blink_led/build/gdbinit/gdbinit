@@ -1,0 +1,2 @@
+source C:/Espressif/frameworks/ESP32_EX/1_blink_led/build/gdbinit/symbols
+source C:/Espressif/frameworks/ESP32_EX/1_blink_led/build/gdbinit/connect
